@@ -15,7 +15,7 @@
 - [x] [阶段 07：特征工程](07_feature_engineering.md)
 - [x] [阶段 08：Baseline 模型](08_baseline_models.md)
 - [x] [阶段 09：强模型训练](09_gbdt_models.md)
-- [ ] [阶段 10：系统调参](10_hyperparameter_tuning.md)
+- [x] [阶段 10：系统调参](10_hyperparameter_tuning.md)
 - [ ] [阶段 11：阈值优化](11_threshold_optimization.md)
 - [ ] [阶段 12：误差分析](12_error_analysis.md)
 - [ ] [阶段 13：模型解释](13_model_explainability.md)

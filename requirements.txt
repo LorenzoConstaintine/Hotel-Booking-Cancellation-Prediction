@@ -2,6 +2,7 @@
 catboost
 joblib
 lightgbm
+optuna
 pandas
 scikit-learn
 xgboost

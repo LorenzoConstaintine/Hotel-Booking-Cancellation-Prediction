@@ -1,0 +1,46 @@
+{
+  "CatBoostClassifier": {
+    "best_value": 0.90954558126606,
+    "params": {
+      "iterations": 600,
+      "depth": 6,
+      "learning_rate": 0.11637555888495177,
+      "l2_leaf_reg": 2.8222627744617443,
+      "bagging_temperature": 0.47105561253122885,
+      "random_strength": 1.7425424030748562
+    },
+    "model_path": "/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/models/tuned_CatBoostClassifier.joblib",
+    "n_trials": 12
+  },
+  "LightGBM": {
+    "best_value": 0.9029803948128736,
+    "params": {
+      "n_estimators": 700,
+      "num_leaves": 89,
+      "max_depth": 4,
+      "learning_rate": 0.06645853351249122,
+      "min_child_samples": 74,
+      "feature_fraction": 0.7506179676244242,
+      "bagging_fraction": 0.9839274845303507,
+      "lambda_l1": 2.3001382058685393e-07,
+      "lambda_l2": 4.978402645739655
+    },
+    "model_path": "/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/models/tuned_LightGBM.joblib",
+    "n_trials": 16
+  },
+  "XGBoost": {
+    "best_value": 0.9018038976379165,
+    "params": {
+      "n_estimators": 400,
+      "max_depth": 6,
+      "learning_rate": 0.0280346163498812,
+      "min_child_weight": 5.321220042517372,
+      "subsample": 0.8372982312159574,
+      "colsample_bytree": 0.9671398133773157,
+      "reg_alpha": 2.3222339114120295e-07,
+      "reg_lambda": 3.9031794802187466e-07
+    },
+    "model_path": "/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/models/tuned_XGBoost.joblib",
+    "n_trials": 6
+  }
+}
