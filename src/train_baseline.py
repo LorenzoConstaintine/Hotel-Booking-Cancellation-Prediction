@@ -1,0 +1,2 @@
+"""Baseline model training entrypoint."""
+

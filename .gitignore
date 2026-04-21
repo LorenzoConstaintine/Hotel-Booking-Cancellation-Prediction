@@ -1,0 +1,10 @@
+.venv/
+.idea/
+__pycache__/
+*.py[cod]
+.DS_Store
+
+logs/
+outputs/models/
+outputs/figures/
+outputs/metrics/*.tmp
