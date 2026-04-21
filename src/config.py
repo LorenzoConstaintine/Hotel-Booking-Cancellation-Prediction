@@ -18,5 +18,15 @@ LOGS_DIR = PROJECT_ROOT / "logs"
 RAW_DATA_PATH = RAW_DATA_DIR / "hotel_bookings.csv"
 TARGET_COLUMN = "is_canceled"
 LEAKAGE_COLUMNS = ["reservation_status", "reservation_status_date"]
+CAUTION_COLUMNS = ["assigned_room_type", "booking_changes"]
+FEATURE_MODES = {
+    "strict_features": {
+        "drop_columns": LEAKAGE_COLUMNS + CAUTION_COLUMNS,
+        "description": "Only booking-time or earlier information is retained.",
+    },
+    "extended_features": {
+        "drop_columns": LEAKAGE_COLUMNS,
+        "description": "Later pre-arrival information may be retained for comparison.",
+    },
+}
 RANDOM_STATE = 42
-
