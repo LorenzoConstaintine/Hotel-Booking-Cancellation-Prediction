@@ -1,0 +1,16 @@
+{
+  "model_name": "untuned CatBoost",
+  "threshold": 0.26,
+  "test_roc_auc": 0.8560318871503081,
+  "test_pr_auc": 0.7548117366658794,
+  "test_precision_at_threshold": 0.660394265232975,
+  "test_recall_at_threshold": 0.7757894736842105,
+  "test_f1_at_threshold": 0.7134559535333979,
+  "test_accuracy_at_threshold": 0.7687048251611643,
+  "test_confusion_matrix": {
+    "tn": 4922,
+    "fp": 1516,
+    "fn": 852,
+    "tp": 2948
+  }
+}

@@ -13,6 +13,7 @@ REPORTS_DIR = OUTPUTS_DIR / "reports"
 METRICS_DIR = OUTPUTS_DIR / "metrics"
 FIGURES_DIR = OUTPUTS_DIR / "figures"
 MODELS_DIR = OUTPUTS_DIR / "models"
+FINAL_DIR = OUTPUTS_DIR / "final"
 LOGS_DIR = PROJECT_ROOT / "logs"
 
 RAW_DATA_PATH = RAW_DATA_DIR / "hotel_bookings.csv"

@@ -1,0 +1,18 @@
+{
+  "final_model_name": "untuned CatBoost",
+  "final_threshold": 0.26,
+  "final_model_path": "/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_model.joblib",
+  "final_preprocessor_path": "/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_preprocessor.joblib",
+  "final_feature_list_path": "/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_feature_list.csv",
+  "source_model_path": "/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/models/gbdt_CatBoostClassifier.joblib",
+  "leakage_columns": [
+    "reservation_status",
+    "reservation_status_date"
+  ],
+  "feature_version": "features_v1",
+  "feature_mode": "strict_features",
+  "encoding_strategy": "catboost",
+  "outlier_strategy": "winsorize_1_99",
+  "scaling_strategy": "none",
+  "duplicate_row_policy": "keep_duplicates_to_preserve_original_distribution"
+}
