@@ -16,6 +16,7 @@ MODELS_DIR = OUTPUTS_DIR / "models"
 LOGS_DIR = PROJECT_ROOT / "logs"
 
 RAW_DATA_PATH = RAW_DATA_DIR / "hotel_bookings.csv"
+SPLIT_INFO_PATH = METRICS_DIR / "split_info.json"
 TARGET_COLUMN = "is_canceled"
 LEAKAGE_COLUMNS = ["reservation_status", "reservation_status_date"]
 CAUTION_COLUMNS = ["assigned_room_type", "booking_changes"]
