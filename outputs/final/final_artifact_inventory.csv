@@ -1,0 +1,13 @@
+artifact,path,size_bytes,required
+acceptance_predictions.csv,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/acceptance_predictions.csv,6197983,False
+catboost_feature_importance.csv,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/catboost_feature_importance.csv,1529,True
+catboost_shap_summary.csv,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/catboost_shap_summary.csv,2442,True
+final_artifact_inventory.csv,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_artifact_inventory.csv,1244,False
+final_feature_list.csv,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_feature_list.csv,1265,True
+final_metrics.json,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_metrics.json,430,True
+final_model.joblib,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_model.joblib,2039565,True
+final_model_card.md,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_model_card.md,2729,True
+final_model_manifest.json,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_model_manifest.json,875,True
+final_predictions.csv,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_predictions.csv,6197983,True
+final_preprocessor.joblib,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/final_preprocessor.joblib,2216,True
+threshold_recommendations.csv,/Users/lorenzo/PycharmProject/MachineLearning/8/outputs/final/threshold_recommendations.csv,1780,True

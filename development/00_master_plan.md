@@ -20,7 +20,7 @@
 - [x] [阶段 12：误差分析](12_error_analysis.md)
 - [x] [阶段 13：模型解释](13_model_explainability.md)
 - [x] [阶段 14：最终定稿与推理接口](14_finalization_and_inference.md)
-- [ ] [阶段 15：实验记录与验收标准](15_experiment_tracking_and_acceptance.md)
+- [x] [阶段 15：实验记录与验收标准](15_experiment_tracking_and_acceptance.md)
 
 ## 强制执行顺序
 
