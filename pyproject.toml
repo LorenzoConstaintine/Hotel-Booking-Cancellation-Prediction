@@ -3,7 +3,10 @@ name = "hotel-booking-cancellation-prediction"
 version = "0.1.0"
 requires-python = ">=3.12"
 dependencies = [
+    "catboost>=1.2.10",
     "joblib>=1.5.3",
+    "lightgbm>=4.6.0",
     "pandas>=3.0.2",
     "scikit-learn>=1.8.0",
+    "xgboost>=3.2.0",
 ]

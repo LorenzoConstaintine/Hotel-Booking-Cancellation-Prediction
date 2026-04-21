@@ -1,4 +1,7 @@
 # Python dependencies are managed with uv.
+catboost
 joblib
+lightgbm
 pandas
 scikit-learn
+xgboost
