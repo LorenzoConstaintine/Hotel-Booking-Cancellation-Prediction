@@ -1,0 +1,81 @@
+candidate_name,error_type,row_index,y_true,y_probability,threshold,hotel,arrival_date_month,customer_type,market_segment,deposit_type,lead_time,total_nights,country,is_repeated_guest
+tuned LightGBM,FN,13320,1,0.0062712585804195,0.23,Resort Hotel,August,Contract,Offline TA/TO,No Deposit,184,5,GBR,0
+tuned LightGBM,FN,12594,1,0.0126488282623154,0.23,Resort Hotel,July,Transient,Direct,No Deposit,326,7,IRL,0
+tuned LightGBM,FN,13533,1,0.0143185196829082,0.23,Resort Hotel,August,Transient,Online TA,No Deposit,203,12,AZE,0
+tuned LightGBM,FN,71285,1,0.0166716755183959,0.23,City Hotel,July,Transient-Party,Online TA,No Deposit,260,3,AUT,0
+tuned LightGBM,FN,108459,1,0.0168888163115944,0.23,City Hotel,July,Transient,Direct,No Deposit,31,2,USA,1
+tuned LightGBM,FN,71342,1,0.0195777732905529,0.23,City Hotel,July,Transient,Online TA,No Deposit,0,1,BEL,0
+tuned LightGBM,FN,71953,1,0.0208971391406812,0.23,City Hotel,July,Transient,Online TA,No Deposit,0,1,FRA,0
+tuned LightGBM,FN,72530,1,0.0216267384080414,0.23,City Hotel,July,Transient,Online TA,No Deposit,47,3,BEL,0
+tuned LightGBM,FN,73598,1,0.0225640631973709,0.23,City Hotel,August,Transient,Online TA,No Deposit,116,1,GBR,0
+tuned LightGBM,FN,13026,1,0.0236441851338282,0.23,Resort Hotel,July,Transient,Online TA,No Deposit,4,2,USA,0
+tuned LightGBM,FN,72536,1,0.0237950422063651,0.23,City Hotel,July,Transient,Online TA,No Deposit,47,3,BEL,0
+tuned LightGBM,FN,72307,1,0.024847750342253,0.23,City Hotel,July,Transient-Party,Online TA,No Deposit,306,3,BEL,0
+tuned LightGBM,FN,78577,1,0.0263457428741976,0.23,City Hotel,July,Transient,Corporate,No Deposit,1,2,PRT,1
+tuned LightGBM,FN,12704,1,0.026898624101612,0.23,Resort Hotel,July,Transient,Online TA,No Deposit,0,1,ESP,0
+tuned LightGBM,FN,71981,1,0.0286688091611299,0.23,City Hotel,July,Transient,Online TA,No Deposit,0,1,SWE,0
+tuned LightGBM,FN,12601,1,0.0297987523494799,0.23,Resort Hotel,July,Transient,Direct,No Deposit,11,4,DEU,0
+tuned LightGBM,FN,12507,1,0.0299265061904257,0.23,Resort Hotel,July,Transient,Online TA,No Deposit,219,7,GBR,0
+tuned LightGBM,FN,34707,1,0.0317544461041151,0.23,Resort Hotel,August,Transient,Direct,No Deposit,0,1,AGO,1
+tuned LightGBM,FN,12983,1,0.0370275563515606,0.23,Resort Hotel,July,Transient-Party,Online TA,No Deposit,23,5,CHE,0
+tuned LightGBM,FN,13089,1,0.0388471807518911,0.23,Resort Hotel,July,Transient,Online TA,No Deposit,2,2,RUS,0
+tuned LightGBM,FP,115334,0,0.972459312329466,0.23,City Hotel,July,Transient,Online TA,No Deposit,116,2,ATF,0
+tuned LightGBM,FP,118613,0,0.9238322164653024,0.23,City Hotel,August,Transient,Online TA,No Deposit,297,12,PRT,0
+tuned LightGBM,FP,39330,0,0.914149953957742,0.23,Resort Hotel,August,Transient,Online TA,No Deposit,197,10,PRT,0
+tuned LightGBM,FP,118222,0,0.9080625081693392,0.23,City Hotel,August,Transient,Online TA,No Deposit,28,3,ZAF,0
+tuned LightGBM,FP,115117,0,0.8929367753967817,0.23,City Hotel,July,Transient,Online TA,No Deposit,103,1,ESP,0
+tuned LightGBM,FP,38114,0,0.8898448497203202,0.23,Resort Hotel,July,Transient,Online TA,No Deposit,52,2,PRT,0
+tuned LightGBM,FP,117602,0,0.8831467263703519,0.23,City Hotel,August,Transient,Online TA,No Deposit,68,2,ESP,0
+tuned LightGBM,FP,119336,0,0.8827590703288641,0.23,City Hotel,August,Transient,Online TA,No Deposit,103,5,CHN,0
+tuned LightGBM,FP,115293,0,0.8823632604345383,0.23,City Hotel,July,Transient,Online TA,No Deposit,27,2,BRA,0
+tuned LightGBM,FP,39286,0,0.875999893175764,0.23,Resort Hotel,August,Transient,Online TA,No Deposit,327,9,PRT,0
+tuned LightGBM,FP,116900,0,0.8759904998497171,0.23,City Hotel,July,Transient,Online TA,No Deposit,90,3,BRA,0
+tuned LightGBM,FP,115209,0,0.871305507508166,0.23,City Hotel,July,Transient,Online TA,No Deposit,132,2,ESP,0
+tuned LightGBM,FP,118838,0,0.8701601457110602,0.23,City Hotel,August,Transient,Online TA,No Deposit,162,5,ESP,0
+tuned LightGBM,FP,118058,0,0.8688821932879429,0.23,City Hotel,August,Transient,Online TA,No Deposit,105,2,ESP,0
+tuned LightGBM,FP,118008,0,0.8675243415352893,0.23,City Hotel,August,Transient,Online TA,No Deposit,112,3,ESP,0
+tuned LightGBM,FP,118025,0,0.8675243415352893,0.23,City Hotel,August,Transient,Online TA,No Deposit,112,3,ESP,0
+tuned LightGBM,FP,118604,0,0.8658515625903828,0.23,City Hotel,August,Transient,Online TA,No Deposit,210,2,ESP,0
+tuned LightGBM,FP,118504,0,0.8656661698027807,0.23,City Hotel,August,Transient,Online TA,No Deposit,268,3,ESP,0
+tuned LightGBM,FP,115607,0,0.8652373873533893,0.23,City Hotel,July,Transient,Online TA,No Deposit,158,2,BRA,0
+tuned LightGBM,FP,115210,0,0.8645619372076517,0.23,City Hotel,July,Transient,Online TA,No Deposit,132,2,ESP,0
+untuned CatBoost,FN,12507,1,0.0113805485102996,0.26,Resort Hotel,July,Transient,Online TA,No Deposit,219,7,GBR,0
+untuned CatBoost,FN,13320,1,0.0130085911414129,0.26,Resort Hotel,August,Contract,Offline TA/TO,No Deposit,184,5,GBR,0
+untuned CatBoost,FN,73595,1,0.0162294320049457,0.26,City Hotel,August,Transient,Online TA,No Deposit,116,1,GBR,0
+untuned CatBoost,FN,73598,1,0.0174540104564304,0.26,City Hotel,August,Transient,Online TA,No Deposit,116,1,GBR,0
+untuned CatBoost,FN,71957,1,0.0186280294176129,0.26,City Hotel,July,Transient,Online TA,No Deposit,31,2,CHE,0
+untuned CatBoost,FN,108459,1,0.0217164073815524,0.26,City Hotel,July,Transient,Direct,No Deposit,31,2,USA,1
+untuned CatBoost,FN,12704,1,0.0222540998995178,0.26,Resort Hotel,July,Transient,Online TA,No Deposit,0,1,ESP,0
+untuned CatBoost,FN,71285,1,0.0243994397045282,0.26,City Hotel,July,Transient-Party,Online TA,No Deposit,260,3,AUT,0
+untuned CatBoost,FN,71953,1,0.0252605387636128,0.26,City Hotel,July,Transient,Online TA,No Deposit,0,1,FRA,0
+untuned CatBoost,FN,13437,1,0.0258308647827528,0.26,Resort Hotel,August,Transient,Online TA,No Deposit,6,1,ESP,0
+untuned CatBoost,FN,78577,1,0.0259003711360983,0.26,City Hotel,July,Transient,Corporate,No Deposit,1,2,PRT,1
+untuned CatBoost,FN,12983,1,0.0273364447503484,0.26,Resort Hotel,July,Transient-Party,Online TA,No Deposit,23,5,CHE,0
+untuned CatBoost,FN,12981,1,0.0273987833982801,0.26,Resort Hotel,July,Transient-Party,Online TA,No Deposit,23,5,CHE,0
+untuned CatBoost,FN,71981,1,0.0276513106585459,0.26,City Hotel,July,Transient,Online TA,No Deposit,0,1,SWE,0
+untuned CatBoost,FN,71342,1,0.0282580246746395,0.26,City Hotel,July,Transient,Online TA,No Deposit,0,1,BEL,0
+untuned CatBoost,FN,13108,1,0.0289938414188683,0.26,Resort Hotel,July,Transient,Direct,No Deposit,189,7,FRA,0
+untuned CatBoost,FN,85647,1,0.0317953677762492,0.26,City Hotel,August,Transient,Complementary,No Deposit,4,1,PRT,1
+untuned CatBoost,FN,72719,1,0.0322769718906063,0.26,City Hotel,August,Transient,Online TA,No Deposit,2,1,PRT,0
+untuned CatBoost,FN,12483,1,0.0349870363205925,0.26,Resort Hotel,July,Transient-Party,Online TA,No Deposit,334,7,IRL,0
+untuned CatBoost,FN,13111,1,0.0372639285403419,0.26,Resort Hotel,July,Transient,Direct,No Deposit,189,7,FRA,0
+untuned CatBoost,FP,117582,0,0.9472696982233624,0.26,City Hotel,August,Transient,Online TA,No Deposit,133,2,QAT,0
+untuned CatBoost,FP,118947,0,0.9119932101084016,0.26,City Hotel,August,Transient,Online TA,No Deposit,175,8,HUN,0
+untuned CatBoost,FP,117715,0,0.9102614388960344,0.26,City Hotel,July,Transient,Online TA,No Deposit,125,9,ITA,0
+untuned CatBoost,FP,39330,0,0.9097142044385496,0.26,Resort Hotel,August,Transient,Online TA,No Deposit,197,10,PRT,0
+untuned CatBoost,FP,119336,0,0.8933043635718168,0.26,City Hotel,August,Transient,Online TA,No Deposit,103,5,CHN,0
+untuned CatBoost,FP,117635,0,0.8932164095754453,0.26,City Hotel,July,Transient,Online TA,No Deposit,143,7,ITA,0
+untuned CatBoost,FP,117200,0,0.8922663058255986,0.26,City Hotel,July,Transient,Online TA,No Deposit,56,2,CHN,0
+untuned CatBoost,FP,119345,0,0.8865453775141343,0.26,City Hotel,August,Transient,Online TA,No Deposit,194,3,ZAF,0
+untuned CatBoost,FP,118127,0,0.8847734384047073,0.26,City Hotel,August,Transient,Online TA,No Deposit,215,3,MAR,0
+untuned CatBoost,FP,116900,0,0.8830245325063301,0.26,City Hotel,July,Transient,Online TA,No Deposit,90,3,BRA,0
+untuned CatBoost,FP,117909,0,0.882468609492476,0.26,City Hotel,August,Transient,Online TA,No Deposit,143,4,GRC,0
+untuned CatBoost,FP,119367,0,0.8819372814601006,0.26,City Hotel,August,Transient,Online TA,No Deposit,212,7,PRT,0
+untuned CatBoost,FP,116901,0,0.8792621219474528,0.26,City Hotel,July,Transient,Online TA,No Deposit,90,3,BRA,0
+untuned CatBoost,FP,119116,0,0.8772344861824326,0.26,City Hotel,August,Transient,Online TA,No Deposit,189,2,RUS,0
+untuned CatBoost,FP,38114,0,0.873657206300667,0.26,Resort Hotel,July,Transient,Online TA,No Deposit,52,2,PRT,0
+untuned CatBoost,FP,119156,0,0.8732459782033329,0.26,City Hotel,August,Transient,Online TA,No Deposit,183,3,ITA,0
+untuned CatBoost,FP,115293,0,0.8723102184324104,0.26,City Hotel,July,Transient,Online TA,No Deposit,27,2,BRA,0
+untuned CatBoost,FP,119282,0,0.8714114658713651,0.26,City Hotel,August,Transient,Online TA,No Deposit,198,4,ITA,0
+untuned CatBoost,FP,115584,0,0.8708020015118146,0.26,City Hotel,July,Transient,Online TA,No Deposit,224,5,ITA,0
+untuned CatBoost,FP,115565,0,0.8691003079269667,0.26,City Hotel,July,Transient,Online TA,No Deposit,276,4,BRA,0
