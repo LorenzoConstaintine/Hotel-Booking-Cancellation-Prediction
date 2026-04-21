@@ -1,0 +1,21 @@
+feature,error_type,sample_size,error_mean,error_median,non_error_mean,top_error_values
+country,FP,20,,,,"ITA:5, BRA:4, PRT:3, CHN:2, QAT:1"
+country,FN,20,,,,"GBR:4, CHE:3, FRA:3, PRT:3, ESP:2"
+agent,FP,20,,,,"9.0:17, 240.0:2, 7.0:1"
+agent,FN,20,,,,"NoAgent:5, 9.0:5, 240.0:4, 250.0:2, 242.0:1"
+total_of_special_requests,FP,20,0.0,0.0,0.86328048541789,
+total_of_special_requests,FN,20,1.65,2.0,0.8600508905852418,
+deposit_type,FP,20,,,,No Deposit:20
+deposit_type,FN,20,,,,No Deposit:20
+customer_type,FP,20,,,,Transient:20
+customer_type,FN,20,,,,"Transient:15, Transient-Party:4, Contract:1"
+required_car_parking_spaces,FP,20,0.0,0.0,0.056566842826384814,
+required_car_parking_spaces,FN,20,0.0,0.0,0.056566842826384814,
+has_special_request,FP,20,0.0,0.0,0.5927774515560775,
+has_special_request,FN,20,0.95,1.0,0.5909179878645527,
+arrival_date_year,FP,20,2017.0,2017.0,2017.0,
+arrival_date_year,FN,20,2017.0,2017.0,2017.0,
+lead_time_log1p,FP,20,4.897455481518355,5.070148647307076,4.386278508554079,
+lead_time_log1p,FN,20,3.0322858660753877,3.321894866573836,4.389929261373502,
+market_segment,FP,20,,,,Online TA:20
+market_segment,FN,20,,,,"Online TA:14, Direct:3, Offline TA/TO:1, Corporate:1, Complementary:1"
