@@ -1,2 +1,4 @@
 # Python dependencies are managed with uv.
+joblib
 pandas
+scikit-learn
