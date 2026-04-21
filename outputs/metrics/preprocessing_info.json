@@ -4,13 +4,42 @@
     "encoding_strategy": "onehot",
     "outlier_strategy": "winsorize_1_99",
     "scaling_strategy": "none",
+    "feature_config": {
+      "version": "features_v1",
+      "add_basic_features": true,
+      "add_time_features": true,
+      "add_log1p_features": true,
+      "peak_season_months": [
+        7,
+        8
+      ]
+    },
     "high_cardinality_columns": [
       "country",
       "agent",
       "company"
     ]
   },
-  "feature_count": 27,
+  "feature_version": "features_v1",
+  "created_feature_columns": [
+    "total_guests",
+    "total_nights",
+    "has_children",
+    "has_special_request",
+    "need_parking",
+    "is_family",
+    "total_previous_history",
+    "arrival_month_number",
+    "arrival_quarter",
+    "arrival_season",
+    "is_peak_season",
+    "lead_time_log1p",
+    "adr_log1p",
+    "days_in_waiting_list_log1p",
+    "previous_cancellations_log1p",
+    "previous_bookings_not_canceled_log1p"
+  ],
+  "feature_count": 43,
   "numeric_columns": [
     "lead_time",
     "arrival_date_year",
@@ -27,7 +56,22 @@
     "days_in_waiting_list",
     "adr",
     "required_car_parking_spaces",
-    "total_of_special_requests"
+    "total_of_special_requests",
+    "total_guests",
+    "total_nights",
+    "has_children",
+    "has_special_request",
+    "need_parking",
+    "is_family",
+    "total_previous_history",
+    "arrival_month_number",
+    "arrival_quarter",
+    "is_peak_season",
+    "lead_time_log1p",
+    "adr_log1p",
+    "days_in_waiting_list_log1p",
+    "previous_cancellations_log1p",
+    "previous_bookings_not_canceled_log1p"
   ],
   "categorical_columns": [
     "hotel",
@@ -40,20 +84,21 @@
     "deposit_type",
     "agent",
     "company",
-    "customer_type"
+    "customer_type",
+    "arrival_season"
   ],
   "transformed_shapes": {
     "train": [
       78703,
-      68
+      87
     ],
     "valid": [
       30449,
-      68
+      87
     ],
     "test": [
       10238,
-      68
+      87
     ]
   },
   "fit_partition": "train",

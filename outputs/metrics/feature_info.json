@@ -1,0 +1,31 @@
+{
+  "feature_version": "features_v1",
+  "config": {
+    "add_basic_features": true,
+    "add_time_features": true,
+    "add_log1p_features": true,
+    "peak_season_months": [
+      7,
+      8
+    ]
+  },
+  "created_feature_columns": [
+    "total_guests",
+    "total_nights",
+    "has_children",
+    "has_special_request",
+    "need_parking",
+    "is_family",
+    "total_previous_history",
+    "arrival_month_number",
+    "arrival_quarter",
+    "arrival_season",
+    "is_peak_season",
+    "lead_time_log1p",
+    "adr_log1p",
+    "days_in_waiting_list_log1p",
+    "previous_cancellations_log1p",
+    "previous_bookings_not_canceled_log1p"
+  ],
+  "total_columns_after_engineering": 48
+}

@@ -5,7 +5,7 @@ from __future__ import annotations
 import argparse
 import json
 import sys
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 from pathlib import Path
 from typing import Literal
 
@@ -18,6 +18,7 @@ if __package__ in {None, ""}:
     sys.path.append(str(Path(__file__).resolve().parents[1]))
 
 from src.config import (
+    FEATURE_INFO_PATH,
     METRICS_DIR,
     PREPROCESSOR_PATH,
     RAW_DATA_PATH,
@@ -25,6 +26,7 @@ from src.config import (
     SPLIT_INFO_PATH,
     TARGET_COLUMN,
 )
+from src.features import FeatureEngineeringConfig, apply_feature_engineering, write_feature_metadata
 from src.leakage import get_feature_columns
 
 
@@ -51,6 +53,7 @@ class PreprocessingConfig:
     encoding_strategy: EncodingStrategy = "onehot"
     outlier_strategy: OutlierStrategy = "winsorize_1_99"
     scaling_strategy: ScalingStrategy = "none"
+    feature_config: FeatureEngineeringConfig = field(default_factory=FeatureEngineeringConfig)
     high_cardinality_columns: list[str] = field(default_factory=lambda: HIGH_CARDINALITY_COLUMNS.copy())
 
 
@@ -209,6 +212,7 @@ def _prepare_base_frame(df: pd.DataFrame, preprocessor: FittedPreprocessor) -> p
 
 
 def fit_preprocessor(df: pd.DataFrame, train_indices: list[int], config: PreprocessingConfig) -> FittedPreprocessor:
+    df = apply_feature_engineering(df, config.feature_config)
     feature_columns = get_feature_columns(list(df.columns), config.feature_mode)
     train_df = df.loc[train_indices, feature_columns].copy()
 
@@ -271,6 +275,7 @@ def fit_preprocessor(df: pd.DataFrame, train_indices: list[int], config: Preproc
 
 
 def transform(df: pd.DataFrame, preprocessor: FittedPreprocessor) -> pd.DataFrame:
+    df = apply_feature_engineering(df, preprocessor.config.feature_config)
     result = _prepare_base_frame(df, preprocessor)
 
     if preprocessor.config.encoding_strategy == "label":
@@ -297,6 +302,7 @@ def build_outlier_report(
     train_indices: list[int],
     preprocessor: FittedPreprocessor,
 ) -> str:
+    original_df = apply_feature_engineering(original_df, preprocessor.config.feature_config)
     train_df = original_df.loc[train_indices, preprocessor.feature_columns].copy()
     train_df = _clean_special_categories(train_df, preprocessor.categorical_columns)
     train_df = _fill_numeric(train_df, preprocessor.numeric_medians)
@@ -354,6 +360,7 @@ def run_preprocessing(
         config = PreprocessingConfig()
 
     df = pd.read_csv(input_path)
+    engineered_df = apply_feature_engineering(df, config.feature_config)
     split_indices = load_split_indices(split_info_path)
     preprocessor = fit_preprocessor(df, split_indices["train"], config)
 
@@ -361,6 +368,7 @@ def run_preprocessing(
         name: transform(df.loc[indices], preprocessor).shape for name, indices in split_indices.items()
     }
     report = build_outlier_report(df, split_indices["train"], preprocessor)
+    feature_metadata_path = write_feature_metadata(engineered_df, config.feature_config, FEATURE_INFO_PATH)
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
     report_path.parent.mkdir(parents=True, exist_ok=True)
@@ -369,7 +377,9 @@ def run_preprocessing(
 
     metadata_path = METRICS_DIR / "preprocessing_info.json"
     metadata = {
-        "config": preprocessor.config.__dict__,
+        "config": asdict(preprocessor.config),
+        "feature_version": preprocessor.config.feature_config.version,
+        "created_feature_columns": engineered_df.attrs.get("created_feature_columns", []),
         "feature_count": len(preprocessor.feature_columns),
         "numeric_columns": preprocessor.numeric_columns,
         "categorical_columns": preprocessor.categorical_columns,
@@ -381,6 +391,7 @@ def run_preprocessing(
 
     print(f"preprocessor: {output_path}")
     print(f"outlier_report: {report_path}")
+    print(f"feature_metadata: {feature_metadata_path}")
     print(f"metadata: {metadata_path}")
     for name, shape in transformed_shapes.items():
         print(f"{name}: shape={shape}")
